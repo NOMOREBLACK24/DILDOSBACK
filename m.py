@@ -15,8 +15,8 @@ from telebot.types import ReplyKeyboardMarkup, KeyboardButton
 loop = asyncio.get_event_loop()
 
 # Bot Configuration: Set with Authority
-TOKEN = '7317769371:AAGb50UF7HK0lm1LwJmfRMJPg7UbSOSHwT8'
-ADMIN_USER_ID = 7663163950 6114033856
+TOKEN = '8062703701:AAHeNmxNqQop9gEP0uAxa9rlIlH7M9Q7ZEI'
+ADMIN_USER_ID = 6114033856
 MONGO_URI = 'mongodb+srv://sharp:sharp@sharpx.x82gx.mongodb.net/?retryWrites=true&w=majority&appName=SharpX'
 USERNAME = "@Flame1969" "@nomore231" # Immutable username for maximum security
 
